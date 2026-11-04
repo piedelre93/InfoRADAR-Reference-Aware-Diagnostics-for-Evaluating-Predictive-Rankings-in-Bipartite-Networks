@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, cite the accompanying miR-RADAR article when available."
+title: "miR-RADAR: Reference-Aware Diagnostics for Association Rankings"
+version: "0.1.2"
+type: software
+authors:
+  - family-names: Delre
+    given-names: Pietro
+  - family-names: Lavecchia
+    given-names: Antonio

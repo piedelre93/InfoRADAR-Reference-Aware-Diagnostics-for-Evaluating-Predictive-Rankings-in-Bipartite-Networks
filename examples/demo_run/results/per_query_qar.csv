@@ -1,0 +1,10 @@
+query_id,matched_donors,native_hits_common_mask,donor_hits_common_mask,retained_positives_common_mask,native_minus_donor_hits
+miR-000,8,0.125,0.375,0.875,-0.25
+miR-001,8,0.0,0.125,0.75,-0.125
+miR-002,8,0.0,0.25,0.875,-0.25
+miR-003,8,0.0,0.25,1.0,-0.25
+miR-004,8,0.0,0.125,1.0,-0.125
+miR-005,8,1.0,0.375,1.0,0.625
+miR-006,8,0.0,0.25,0.875,-0.25
+miR-007,8,0.75,0.0,0.75,0.75
+miR-008,8,0.875,0.375,0.875,0.5

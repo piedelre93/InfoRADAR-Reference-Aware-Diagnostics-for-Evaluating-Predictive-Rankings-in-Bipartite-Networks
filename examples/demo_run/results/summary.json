@@ -1,0 +1,278 @@
+{
+  "colipe_aware_inspired": {
+    "method": "adapted CoLiPE/AWARE-inspired views, not original framework",
+    "status": "OK",
+    "views": {
+      "algorithm_bias": {
+        "note": "Adapted within-query top-K preferential attachment overlap, not the complete CoLiPE bias score.",
+        "overlap": {
+          "pa_top3_overlap_fraction": 0.18518518518518517,
+          "pa_top5_overlap_fraction": 0.4
+        },
+        "status": "OK"
+      },
+      "benchmark_bias": {
+        "positive_pairs_total": 9,
+        "test_positive_disease_degree_quantiles": [
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          2.0
+        ],
+        "test_positives_to_disease_degree_le_cutoff": 1.0
+      },
+      "node_balanced": {
+        "inverse_training_degree_weighted_pooled_auroc_adaptation": 0.6707545989237892,
+        "query_macro_auroc": 0.6666666666666666
+      },
+      "strata": {
+        "disease_degree_gt_8": {
+          "n_labeled": 0,
+          "n_pos": 0,
+          "sampled_auc": null,
+          "sampled_average_precision": null
+        },
+        "disease_degree_le_8": {
+          "n_labeled": 27,
+          "n_pos": 9,
+          "sampled_auc": 0.654320987654321,
+          "sampled_average_precision": 0.5295966768773785
+        }
+      },
+      "summary": {
+        "included_views": [
+          "algorithm_bias",
+          "benchmark_bias",
+          "node_balanced",
+          "strata"
+        ],
+        "note": "Narrative aggregation only: no validated CoLiPE composite score is implied."
+      }
+    }
+  },
+  "degree_matched_row_spearman": {
+    "mean_spearman": 0.010878010878010876,
+    "note": "Within exact training-query-degree groups, symmetric eligible candidate masks.",
+    "pairs_evaluated": 36,
+    "seed": 7,
+    "status": "OK"
+  },
+  "exact_degree_auc": {
+    "auroc": 0.8,
+    "eligible_queries": 5,
+    "mode": "exact",
+    "note": "Comparison-weighted within-query, degree-matched sampled-pair AUROC.",
+    "positive_negative_comparisons": 5,
+    "status": "OK"
+  },
+  "fmap": {
+    "bins": "none",
+    "chains": [
+      {
+        "acceptance": 0.6526315789473685,
+        "accepted": 124,
+        "accepted_k2": 89,
+        "accepted_k3": 27,
+        "accepted_k4plus": 8,
+        "chain": 0,
+        "conservation": {
+          "allowed_cells": true,
+          "column_margins": true,
+          "row_by_bin_margins": true,
+          "row_margins": true
+        },
+        "fraction_observed_cells_touched": 1.0,
+        "proposals": 190,
+        "seed": 7
+      },
+      {
+        "acceptance": 0.6052631578947368,
+        "accepted": 115,
+        "accepted_k2": 81,
+        "accepted_k3": 24,
+        "accepted_k4plus": 10,
+        "chain": 1,
+        "conservation": {
+          "allowed_cells": true,
+          "column_margins": true,
+          "row_by_bin_margins": true,
+          "row_margins": true
+        },
+        "fraction_observed_cells_touched": 1.0,
+        "proposals": 190,
+        "seed": 104736
+      }
+    ],
+    "effects": {
+      "degree_gt_8": {
+        "fmap_excess": null,
+        "n_heldout": 0,
+        "null_mean_percentile": null,
+        "observed_mean_percentile": null,
+        "rhat": null
+      },
+      "degree_le_8": {
+        "fmap_excess": 0.033333333333333326,
+        "n_heldout": 9,
+        "null_mean_percentile": 0.5500000000000002,
+        "observed_mean_percentile": 0.5833333333333335,
+        "rhat": 1.0015194110891854
+      },
+      "overall": {
+        "fmap_excess": 0.033333333333333326,
+        "n_heldout": 9,
+        "null_mean_percentile": 0.5500000000000002,
+        "observed_mean_percentile": 0.5833333333333335,
+        "rhat": 1.0015194110891854
+      }
+    },
+    "n_eligible_cells": 117,
+    "n_heldout": 9,
+    "note": "Conditional MCMC estimate; inspect chain acceptance and Rhat. No estimate is reported if a chain has zero accepted moves; disconnected components or poor mixing need investigation. strata preserve original disease bin margins. Exact manuscript numbers also depend on original masks and sampler schedule.",
+    "reference": "fixed row/column margins, row-by-candidate-degree-bin counts, eligibility masks",
+    "settings": {
+      "burn": 90,
+      "chains": 2,
+      "draws_per_chain": 10,
+      "max_cycle": 16,
+      "seed": 7,
+      "thin": 10,
+      "threshold": 8
+    },
+    "status": "OK"
+  },
+  "input": {
+    "background": "examples/demo_run/data/background.csv",
+    "eligibility": null,
+    "matrix_cells": 126,
+    "matrix_shape": [
+      9,
+      14
+    ],
+    "n_allowed": 117,
+    "n_background": 18,
+    "n_test": 9,
+    "n_train": 9,
+    "scores": "examples/demo_run/data/scores.csv",
+    "test": "examples/demo_run/data/test.csv",
+    "train": "examples/demo_run/data/train.csv"
+  },
+  "interpretation": {
+    "auroc": "Sampled unannotated pairs are evaluation backgrounds, not experimentally validated negatives.",
+    "coLiPE_XSwap": "Adapted comparator modules are NOT upstream CoLiPE MATLAB or original XSwap.",
+    "fmap": "FMAP is a conditional fixed-margin MCMC estimate, not an ordinary AUROC.",
+    "paper_exact_status": "Protocol-oriented candidate implementation; numerical reproduction gate remains to be completed.",
+    "pdc": "PDC is an AUROC contrast under a stated score intervention on fixed sampled pairs.",
+    "qar": "QAR@K uses matched donor rankings on symmetric eligible candidate masks."
+  },
+  "log2_degree_auc": {
+    "auroc": 0.8333333333333334,
+    "eligible_queries": 6,
+    "mode": "log2",
+    "note": "Comparison-weighted within-query, degree-matched sampled-pair AUROC.",
+    "positive_negative_comparisons": 6,
+    "status": "OK"
+  },
+  "pdc": {
+    "background_pairs": 18,
+    "degree_plus_query_auroc": 0.5987654320987653,
+    "degree_prior_auroc": 0.5987654320987653,
+    "model_pooled_auroc": 0.654320987654321,
+    "model_row_centered_auroc": 0.6481481481481481,
+    "note": "PDC degree reference uses log1p(training disease degree) + log1p(training query degree) on the same fixed sampled labeled pairs. Row-centering is a separate intervention on frozen scores.",
+    "pdc_degree_reference": 0.0,
+    "pdc_model_row_centering": -0.006172839506172867,
+    "positives": 9,
+    "sampled_pairs": 27,
+    "status": "OK"
+  },
+  "preferential_attachment_overlap": {
+    "note": "Adapted within-query top-K preferential attachment overlap, not the complete CoLiPE bias score.",
+    "overlap": {
+      "pa_top3_overlap_fraction": 0.18518518518518517,
+      "pa_top5_overlap_fraction": 0.4
+    },
+    "status": "OK"
+  },
+  "provenance": {
+    "examples/demo_run/data/background.csv": "93e30d8f5f0e207be192f5a755e4cff32a532f33a6b68021f3d8b012b20aa295",
+    "examples/demo_run/data/scores.csv": "5112f4de214070bb1a03c388a56e62c6e63aebbe381f58a90570f6784c0c5524",
+    "examples/demo_run/data/test.csv": "290abad228c1ee8d394958276be9f276f4839432a1accba977879bddb961a87a",
+    "examples/demo_run/data/train.csv": "28a50fb41e3ea47ef5d5857f679cfeed4b07af83ba5b0b27f037cf5b93910ce7"
+  },
+  "qar_at_k": {
+    "average_retained_heldout_positives": 8.0,
+    "degree_match": "exact",
+    "donor_hits": 2.125,
+    "k": 3,
+    "native_hits": 2.75,
+    "native_minus_donor_hits": 0.625,
+    "note": "Symmetric common-candidate mask removes training positives of BOTH recipient and donor. Aggregation averages over matched donors within each recipient, then sums hits.",
+    "ordered_donor_pairs": 72,
+    "original_heldout_positives_eligible": 9,
+    "pool": "test-panel",
+    "qar_ratio": 1.2941176470588236,
+    "recipients": 9,
+    "status": "OK"
+  },
+  "qar_auc": {
+    "donor_auroc_mean": 0.5277777777777778,
+    "native_auroc_mean": 0.6666666666666666,
+    "note": "Distinct QAR-AUC sampled-pair score-row exchange; preserves recipient test labels.",
+    "qar_auc_difference": 0.13888888888888884,
+    "qar_auc_ratio": 1.263157894736842,
+    "recipients": 9,
+    "status": "OK"
+  },
+  "retrieval": {
+    "eligible_queries": 9,
+    "heldout_positives": 9,
+    "metrics": {
+      "average_precision": 0.2994200244200244,
+      "hits@3": 0.3333333333333333,
+      "hits@5": 0.4444444444444444,
+      "ndcg@3": 0.23676997261905086,
+      "ndcg@5": 0.28462292351609453,
+      "precision@3": 0.1111111111111111,
+      "precision@5": 0.08888888888888889,
+      "recall@3": 0.3333333333333333,
+      "recall@5": 0.4444444444444444,
+      "reciprocal_rank": 0.2994200244200244
+    },
+    "status": "OK"
+  },
+  "sampled_pair_discrimination": {
+    "background_pairs": 18,
+    "degree_prior_sampled_pooled_auroc": 0.5987654320987653,
+    "degree_product_sampled_pooled_auroc": 0.5987654320987653,
+    "eligible_within_query_auroc": 9,
+    "entity_balanced_auc_macro": 0.6666666666666666,
+    "inverse_degree_weighted_pooled_auroc_proxy": 0.6707545989237892,
+    "labeled_pairs": 27,
+    "note": "Background pairs are unannotated, not validated biological negatives. Inverse-degree weighting is an AWARE-inspired proxy, not the published optimization.",
+    "positives": 9,
+    "sampled_pooled_auprc": 0.5295966768773785,
+    "sampled_pooled_auroc": 0.654320987654321,
+    "status": "OK",
+    "within_query_auprc_macro": 0.7407407407407407,
+    "within_query_auroc_macro": 0.6666666666666666
+  },
+  "toolkit": {
+    "name": "miR-RADAR",
+    "profile": "reference-aware post-hoc audit; independently auditable settings",
+    "version": "0.1.0"
+  },
+  "xswap_style_prior": {
+    "acceptance_rate": 0.9753086419753086,
+    "accepted_total": 79,
+    "algorithm": "in-house bipartite 2x2 edge swap (XSwap-style, not original XSwap)",
+    "attempts_per_edge": 3,
+    "attempts_total": 81,
+    "fraction_model_test_pairs_with_nonzero_prior": 0.25925925925925924,
+    "model_minus_swap_prior_auroc": 0.10802469135802473,
+    "permutations": 3,
+    "sampled_pooled_auroc_prior": 0.5462962962962963,
+    "status": "OK"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "expected": {
+    "pdc": 0.0910602068950711,
+    "qar_binary": 1.108789517014894,
+    "qar_lambdarank": 1.0836240219073632,
+    "qar_recipients": 503,
+    "qar_pairs": 22471,
+    "fmap_lambdarank_observed": 0.8742479418767246,
+    "fmap_degree_prior_observed": 0.8651724551884361
+  },
+  "observed": {
+    "qar_binary": 1.108789517014894,
+    "pdc": 0.0910602068950711,
+    "qar_lambdarank": 1.0836240219073632,
+    "fmap_lambdarank_observed": 0.8742479418767246,
+    "fmap_degree_prior_observed": 0.865172455188436
+  },
+  "checks": {
+    "qar_binary": true,
+    "binary_nrecipients": true,
+    "binary_donor_pairs": true,
+    "qar_lambdarank": true,
+    "lambdarank_nrecipients": true,
+    "lambdarank_donor_pairs": true,
+    "pdc": true,
+    "fmap_lambdarank_observed": true,
+    "fmap_degree_prior_observed": true
+  }
+}
