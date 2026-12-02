@@ -1,0 +1,5 @@
+Upstream file: IC-index_experiments_predictions.zip
+Record: https://doi.org/10.5281/zenodo.18140023
+Expected size: 146611432 bytes
+Expected SHA-256: 19b4799c3eae36fc72be9548d227c3db5ba74643aac6f10ccc7fc64511132c36
+The companion fetch_inputs.py was executed but failed with URLError: [Errno -3] Temporary failure in name resolution. The public record was accessible separately; two binary download attempts also failed. No full model-score replay is claimed. The reference-only replay of archived labels, degrees and occupancies passed its listed checks.

@@ -1,0 +1,10 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /mnt/data/radar_cycle3/repo
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: mir-radar
+  Building wheel for mir-radar (pyproject.toml): started
+  Building wheel for mir-radar (pyproject.toml): finished with status 'done'
+  Created wheel for mir-radar: filename=mir_radar-0.2.0rc3-py3-none-any.whl size=51366 sha256=a1a1bb51e06be12abca838a4dc2cb3d0021f5d2446b3e8b55a58772ab1ae858a
+  Stored in directory: /tmp/pip-ephem-wheel-cache-rlga6r29/wheels/6d/8f/e1/b7fe9c297bfd81ecee3ddaba4a0794e99b726b68a4489acd82
+Successfully built mir-radar

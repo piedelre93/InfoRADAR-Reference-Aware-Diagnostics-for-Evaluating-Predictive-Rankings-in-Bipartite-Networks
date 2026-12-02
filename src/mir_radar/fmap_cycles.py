@@ -24,9 +24,9 @@ def cycle_sampler(initial, mask, pscore, edge_rows, edge_cols, bin_starts, bin_s
     changed=np.zeros(initial.shape,dtype=np.uint8)
     accepted=np.zeros(12,dtype=np.int64)
     proposed=np.zeros(12,dtype=np.int64)
-    ids=np.empty(400,dtype=np.int32)
-    oldc=np.empty(400,dtype=np.int32)
-    newc=np.empty(400,dtype=np.int32)
+    ids=np.empty(max(2, np.max(bin_caps)),dtype=np.int32)
+    oldc=np.empty(max(2, np.max(bin_caps)),dtype=np.int32)
+    newc=np.empty(max(2, np.max(bin_caps)),dtype=np.int32)
     total_steps=burn+draws*thin
     for step in range(total_steps):
         pick=np.random.random()*bin_weights[-1]

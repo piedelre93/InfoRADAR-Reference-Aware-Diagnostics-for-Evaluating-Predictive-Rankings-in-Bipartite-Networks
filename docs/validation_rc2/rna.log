@@ -1,0 +1,6 @@
+aff_0 max error 2.220446049250313e-16
+aff_1 max error 2.220446049250313e-16
+aff_42 max error 5.551115123125783e-16
+rdock max error 2.220446049250313e-16
+ligand_degree max error 0.0
+60/60 comparisons passed tolerance 1e-10

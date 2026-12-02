@@ -1,0 +1,9 @@
+unit,model,metric,computed,expected,tolerance,passed,mode
+five-fold mean,HiSHANMDA,pooled,0.9222457936096105,0.9222,5.0001e-05,True,frozen_scores
+five-fold mean,HiSHANMDA,centered,0.8461544722892057,0.846,0.000500001,True,frozen_scores
+five-fold mean,HiSHANMDA,degree,0.853760823336691,0.8538,5.0001e-05,True,frozen_scores
+five-fold mean,NIMCGCN,pooled,0.916172939368965,0.9162,5.0001e-05,True,frozen_scores
+five-fold mean,NIMCGCN,centered,0.8500726643129195,0.85,0.000500001,True,frozen_scores
+five-fold mean,NIMCGCN,degree,0.853760823336691,0.8538,5.0001e-05,True,frozen_scores
+five-fold mean,degree reference,PDC (raw degree; MS Methods),0.05757769231030123,0.0649,5.0001e-05,False,frozen_scores
+five-fold mean,degree reference,PDC (log1p degree; alternative scale),0.06486370989896524,0.0649,5.0001e-05,True,scale_diagnostic_not_MS_definition

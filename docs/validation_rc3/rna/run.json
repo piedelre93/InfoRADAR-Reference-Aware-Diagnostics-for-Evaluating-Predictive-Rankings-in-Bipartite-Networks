@@ -1,0 +1,12 @@
+{
+  "benchmark": "rna",
+  "scope": "Table 5 / SI S13 Table S50 (primary archived-state replay)",
+  "archive_sha256": "d5987e6697b370e11f00e60aee5cbafd9baeae603928137a908ff890fedbae13",
+  "status": "PASS",
+  "new_mcmc": false,
+  "toolkit_version": "0.2.0rc3",
+  "archive_filename": "miR_RADAR_RNAmigos2_Zenodo_v1.1.zip",
+  "comparisons": 119,
+  "passed": 119,
+  "elapsed_seconds": 8.026
+}

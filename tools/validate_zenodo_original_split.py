@@ -47,7 +47,7 @@ def main():
             score=arr(filename)
             ds=Dataset(score,q,d,t,e,b,~t,{})
             aqar,_=qar(ds,k=50,pool='test-panel',degree_match='exact')
-            apdc=pdc(ds)
+            apdc=pdc(ds, degree_scale="log1p", center_scope="eligible")
             result['observed']['qar_'+label]=aqar['qar_ratio']
             result['observed']['pdc']=apdc['pdc_degree_reference']
             result['checks']['qar_'+label]=bool(abs(aqar['qar_ratio']-EXPECTED['qar_'+label])<1e-10)

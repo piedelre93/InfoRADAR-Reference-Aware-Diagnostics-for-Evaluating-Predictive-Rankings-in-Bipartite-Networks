@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, cite the accompanying miR-RADAR article when available."
-title: "miR-RADAR: Reference-Aware Diagnostics for Association Rankings"
-version: "0.1.2"
+title: "InfoRADAR: Reference-Aware Diagnostics for Evaluating Predictive Rankings in Bipartite Networks"
+version: "0.2.0rc3"
 type: software
 authors:
   - family-names: Delre

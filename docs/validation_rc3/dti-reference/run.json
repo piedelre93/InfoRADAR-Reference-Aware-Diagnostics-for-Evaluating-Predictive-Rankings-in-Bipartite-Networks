@@ -1,0 +1,12 @@
+{
+  "benchmark": "dti-reference",
+  "scope": "Table 4 target-degree baseline and DTI FMAP occupancy constraints (no upstream predictions)",
+  "archive_sha256": "7b617e1432ef0632e3288e023eb8dea1e978fac8ae809843a7bb4f2493b9c17f",
+  "status": "PASS",
+  "new_mcmc": false,
+  "toolkit_version": "0.2.0rc3",
+  "archive_filename": "miR_RADAR_DTI_ZENODO_v1.0.0_FINAL.zip",
+  "comparisons": 110,
+  "passed": 110,
+  "elapsed_seconds": 1.362
+}

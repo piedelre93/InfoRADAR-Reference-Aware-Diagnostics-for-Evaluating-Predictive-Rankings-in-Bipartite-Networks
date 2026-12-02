@@ -1,0 +1,12 @@
+unit,model,metric,computed,expected,tolerance,passed,mode
+chain 0,LambdaRank and degree prior,maximum scalar trace error,0.0,0.0,1e-10,True,regenerated_historical_reference
+chain 1,LambdaRank and degree prior,maximum scalar trace error,0.0,0.0,1e-10,True,regenerated_historical_reference
+chain 2,LambdaRank and degree prior,maximum scalar trace error,0.0,0.0,1e-10,True,regenerated_historical_reference
+chain 3,LambdaRank and degree prior,maximum scalar trace error,0.0,0.0,1e-10,True,regenerated_historical_reference
+,LambdaRank,observed,0.8742479418767246,0.8742479418767246,1e-10,True,regenerated_historical_reference
+,LambdaRank,expected,0.8616741368030744,0.8616741368030744,1e-10,True,regenerated_historical_reference
+,LambdaRank,FMAP,0.012573805073650246,0.012573805073650246,1e-10,True,regenerated_historical_reference
+,degree prior,observed,0.8651724551884361,0.8651724551884361,1e-10,True,regenerated_historical_reference
+,degree prior,expected,0.8650870041099222,0.8650870041099222,1e-10,True,regenerated_historical_reference
+,degree prior,FMAP,8.545107851387623e-05,8.545107851387623e-05,1e-10,True,regenerated_historical_reference
+,LambdaRank,FMAP (MS Table 2),0.012573805073650246,0.01257,5.000001e-06,True,manuscript_rounded_value

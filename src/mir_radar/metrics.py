@@ -91,6 +91,13 @@ def safe_auc(y, s, weights=None):
     y = np.asarray(y, dtype=int)
     if len(y) == 0 or len(np.unique(y)) < 2:
         return None
+    if weights is None:
+        # Mann-Whitney numerator with exact half-credit ties. Avoid sorting
+        # all scores and sklearn validation for every matched QAR comparison.
+        s = np.asarray(s)
+        neg = np.sort(s[y == 0]); pos = s[y == 1]
+        credit2 = np.searchsorted(neg, pos, side='left').sum(dtype=np.int64) + np.searchsorted(neg, pos, side='right').sum(dtype=np.int64)
+        return float(credit2 / (2 * len(pos) * len(neg)))
     return float(roc_auc_score(y, s, sample_weight=weights))
 
 

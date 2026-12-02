@@ -3,7 +3,7 @@ requires = ["setuptools>=77.0.3", "wheel"]
 build-backend = "setuptools.build_meta"
 [project]
 name = "mir-radar"
-version = "0.1.2"
+version = "0.2.0rc3"
 description = "Architecture-independent diagnostics of ranked bipartite associations"
 readme = "README.md"
 license = "MIT"
@@ -12,6 +12,7 @@ requires-python = ">=3.10"
 dependencies = ["numpy>=1.26,<3", "pandas>=2.1,<3", "scipy>=1.11,<2", "scikit-learn>=1.3,<2", "numba>=0.60,<1"]
 [project.scripts]
 mir-radar = "mir_radar.cli:main"
+info-radar = "mir_radar.cli:main"
 [tool.setuptools.packages.find]
 where = ["src"]
 [tool.pytest.ini_options]

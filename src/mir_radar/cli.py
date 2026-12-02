@@ -8,7 +8,7 @@ from pathlib import Path
 
 import numpy as np
 from . import __version__
-from .io import load_dataset
+from .io import load_dataset, load_predictions
 from .metrics import retrieval, discriminations, exact_degree_auroc, pa_overlap, spearman_rows
 from .diagnostics import pdc, qar, qar_auc
 from .fmap import fmap
@@ -74,7 +74,7 @@ def evaluate(args):
                 'n_allowed':int(ds.allowed.sum())},
        'retrieval':r,
        'sampled_pair_discrimination':discr,
-       'pdc':pdc(ds,bootstraps=args.pdc_bootstraps,seed=args.seed),
+       'pdc':pdc(ds,bootstraps=args.pdc_bootstraps,seed=args.seed, degree_scale=args.pdc_degree_scale, center_scope=args.pdc_center_scope),
        'qar_at_k':qr,
        'qar_auc':qar_auc(ds,pool=args.donor_pool,degree_match=args.donor_match,
                           max_donors=args.max_donors,seed=args.seed),
@@ -180,6 +180,8 @@ def main(argv=None):
     run.add_argument('--donor-pool',choices=('test-panel','test-positive','all'),default='test-panel')
     run.add_argument('--donor-match',choices=('exact','quartile'),default='exact')
     run.add_argument('--max-donors',type=int,default=0,help='0 = all eligible matched donors')
+    run.add_argument('--pdc-degree-scale',choices=('raw','log1p'),default='raw',help='raw = current manuscript; log1p = legacy replay')
+    run.add_argument('--pdc-center-scope',choices=('all','eligible'),default='all')
     run.add_argument('--pdc-bootstraps',type=int,default=0)
     run.add_argument('--row-pairs',type=int,default=500)
     run.add_argument('--degree-cutoff',type=int,default=8)
@@ -199,20 +201,28 @@ def main(argv=None):
     run.add_argument('--fmap-draws',type=int,default=100)
     run.add_argument('--fmap-thin',type=int,default=400)
     run.add_argument('--fmap-chains',type=int,default=4)
-    run.add_argument('--fmap-max-cycle',type=int,default=16)
+    run.add_argument('--fmap-max-cycle',type=int,default=0,help='0 = all feasible lengths; positive = capped support')
     run.add_argument('--fmap-traces',action='store_true')
+    from .guided import add_parser, run_guided
+    add_parser(sub)
+    from . import reproduce
+    reproduce.add_parser(sub)
     a=p.parse_args(argv)
     try:
         if a.command=='make-demo':
             make_demo(a)
+        elif a.command=='reproduce':
+            reproduce.run(a)
+        elif a.command in ('analyze','example','check'):
+            run_guided(a)
         else:
             if any(getattr(a,n)<0 for n in ('fmap_burn','fmap_draws','fmap_thin','fmap_chains',
                    'xswap_permutations','xswap_grouped_permutations','xswap_attempts_per_edge','pdc_bootstraps')):
                 raise ValueError('Sampler and count arguments cannot be negative')
             if a.fmap and (a.fmap_draws<1 or a.fmap_thin<1 or a.fmap_chains<2):
                 raise ValueError('FMAP requires >=1 draw/chain, >=1 thin and >=2 chains')
-            if a.fmap_max_cycle>32 or a.fmap_max_cycle<2:
-                raise ValueError('FMAP max cycle must be 2..32')
+            if a.fmap_max_cycle != 0 and a.fmap_max_cycle<2:
+                raise ValueError('FMAP max cycle must be 0 (all lengths) or >=2')
             if a.colipe_bias and a.colipe_tie_repeats<1:
                 raise ValueError('CoLiPE tie repetitions must be positive')
             if a.xswap_grouped and (a.xswap_grouped_permutations<1 or a.xswap_attempts_per_edge<1):
@@ -220,7 +230,7 @@ def main(argv=None):
             if a.xswap and (a.xswap_permutations<1 or a.xswap_attempts_per_edge<1):
                 raise ValueError('Edge swap sampling requires positive sampling counts')
             evaluate(a)
-    except (ValueError,KeyError,MemoryError) as ex:
+    except (ValueError,KeyError,MemoryError,OSError) as ex:
         p.error(str(ex))
 
 if __name__=='__main__':

@@ -1,18 +1,21 @@
 # Validation roadmap before paper-linked release
 
-## Already implemented in candidate
-- Variable query/candidate counts and string ID matching across CSV/TSV/NPY/NPZ.
-- Common fixed-population AUROC/PDC; donor-matched, symmetric-mask QAR@K.
-- Fixed-margin MCMC with conservation checks and 3 FMAP effect channels.
-- Conventional metrics, structural priors, degree-aware controls and adapted comparator views.
-- CLI, Conda packaging, structured JSON/CSV outputs, reproducible seeds, checksums.
-- Independent original HMDD v3.2 replay gate **PASSED** for PDC (+0.091060206895), Binary QAR@50 (1.108789517), LambdaRank QAR@50 (1.083624022), both FMAP observed percentiles and denominator checks (503 recipients; 22,471 matched pairs). See `original_split_validation.json`.
+For the current evidence and exact coverage see [RC3 validation](VALIDATION_RC3.md) and [paper reproduction](PAPER_REPRODUCTION.md). Earlier RC1/RC2 and v0.1.2 validation files are retained for provenance; historical values must not be interpreted as the corrected manuscript's raw-degree PDC.
 
-## To certify before the manuscript links this as paper-exact software
-1. FMAP original LambdaRank 12-chain trace replay passed separately; expand certification to AMHMDA/MHMDA and all model conditions, including Monte Carlo uncertainties.
-2. Compare all 5 split × 5/6 conditions of each pipeline against the archived paper tables and denominators.
-3. Verify full synthetic calibration from SI Part F/G/H and store calibration source configurations.
-4. Benchmark large matrices, sparse-memory behavior, performance and partial-candidate eligibility.
-5. Source-compatible CoLiPE formula and independent degree-grouped XSwap now numerically certified against archived independent results; upstream MATLAB and official xswap C++ executable parity remain to test (optional dependencies).
-6. Generate a golden `test_examples/` folder and a complete reproducibility report for a third party.
-7. Align GitHub tagged release and Zenodo code snapshot; ensure README does not overstate software capabilities.
+## Verified in RC3
+
+- Generic toolkit tests and common-mask diagnostics; unsigned FMAP rank fix.
+- Primary RNAmigos2 Table 5 and S50 numerical replay using frozen scores and all 12,000 primary saved states.
+- Selected original HMDD v3.2 metrics, exact primary LambdaRank FMAP regeneration (four chains).
+- HMDD v2.0 frozen-score and centering values; one open PDC scale discrepancy explicitly fails the raw-scale comparison.
+- DTI target-degree baseline and archived occupancy/endpoint constraints; full model-score path remains unexecuted.
+- Exact small-network enumeration and formal invariances, not the original factorial simulations.
+
+## Before final release
+
+1. Resolve the HMDD PDC scale and all related resampling provenance; align MS/SI and code without forcing agreement.
+2. Obtain and verify external DTI predictions; execute the full DTI path and companion IC-index checks.
+3. Reproduce remaining HMDD frozen-score, cross-release, graph refit/stratified/bootstrap and synthetic calibration experiments.
+4. Review the public data release's licenses and provenance; confirm stable DOI links and version alignment.
+5. Retest clean installations and platform support; benchmark the final software and update manuscript software scope and runtime.
+6. Perform independent final review of user documentation and failure reporting.

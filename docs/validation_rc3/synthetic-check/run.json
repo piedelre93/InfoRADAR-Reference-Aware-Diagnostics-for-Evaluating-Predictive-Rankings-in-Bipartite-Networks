@@ -1,0 +1,12 @@
+{
+  "benchmark": "synthetic-check",
+  "scope": "SI S3: exact 484-state space and formal invariance checks (not the archived 120 worlds)",
+  "archive_sha256": null,
+  "status": "PASS",
+  "new_mcmc": false,
+  "toolkit_version": "0.2.0rc3",
+  "archive_filename": null,
+  "comparisons": 9,
+  "passed": 9,
+  "elapsed_seconds": 0.018
+}

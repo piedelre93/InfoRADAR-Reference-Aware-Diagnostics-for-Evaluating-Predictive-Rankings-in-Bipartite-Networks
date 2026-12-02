@@ -1,0 +1,12 @@
+{
+  "benchmark": "hmdd-v32-fmap",
+  "scope": "Table 2 LambdaRank full-GIP FMAP; primary historical chain regeneration",
+  "archive_sha256": "2af9b6b615504ec0e502d21c3a33f20f2027249b279754dc7474bbff3ed039de",
+  "status": "PASS",
+  "new_mcmc": true,
+  "toolkit_version": "0.2.0rc3",
+  "archive_filename": "InfoRADAR_HMDD_frozen_inputs_rc3.zip",
+  "comparisons": 11,
+  "passed": 11,
+  "elapsed_seconds": 2.054
+}

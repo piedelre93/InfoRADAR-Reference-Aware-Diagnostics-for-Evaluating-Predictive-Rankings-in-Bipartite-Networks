@@ -1,0 +1,447 @@
+{
+  "degree_reference": {
+    "discrimination": {
+      "background_pairs": 144,
+      "degree_prior_sampled_pooled_auroc": 0.8333333333333334,
+      "degree_product_sampled_pooled_auroc": 0.8333333333333334,
+      "eligible_within_query_auroc": 8,
+      "entity_balanced_auc_macro": 0.8333333333333334,
+      "inverse_degree_weighted_pooled_auroc_proxy": 0.8749999999999998,
+      "labeled_pairs": 152,
+      "note": "Background pairs are unannotated, not validated biological negatives. Inverse-degree weighting is an AWARE-inspired proxy, not the published optimization.",
+      "positives": 8,
+      "sampled_pooled_auprc": 0.14285714285714285,
+      "sampled_pooled_auroc": 0.8333333333333334,
+      "status": "OK",
+      "within_query_auprc_macro": 0.14285714285714285,
+      "within_query_auroc_macro": 0.8333333333333334
+    },
+    "retrieval": {
+      "eligible_queries": 8,
+      "heldout_positives": 8,
+      "metrics": {
+        "average_precision": 0.14285714285714285,
+        "hits@10": 1.0,
+        "hits@20": 1.0,
+        "hits@50": 1.0,
+        "ndcg@10": 0.5197142341886782,
+        "ndcg@20": 0.5197142341886782,
+        "ndcg@50": 0.5197142341886782,
+        "precision@10": 0.1,
+        "precision@20": 0.05263157894736842,
+        "precision@50": 0.05263157894736842,
+        "recall@10": 1.0,
+        "recall@20": 1.0,
+        "recall@50": 1.0,
+        "reciprocal_rank": 0.3704081632653061
+      },
+      "status": "OK"
+    }
+  },
+  "discrimination": {
+    "background_pairs": 144,
+    "degree_prior_sampled_pooled_auroc": 0.8333333333333334,
+    "degree_product_sampled_pooled_auroc": 0.8333333333333334,
+    "eligible_within_query_auroc": 8,
+    "entity_balanced_auc_macro": 0.7361111111111112,
+    "inverse_degree_weighted_pooled_auroc_proxy": 0.7226562499999998,
+    "labeled_pairs": 152,
+    "note": "Background pairs are unannotated, not validated biological negatives. Inverse-degree weighting is an AWARE-inspired proxy, not the published optimization.",
+    "positives": 8,
+    "sampled_pooled_auprc": 0.17689412302380872,
+    "sampled_pooled_auroc": 0.7152777777777778,
+    "status": "OK",
+    "within_query_auprc_macro": 0.4154265873015873,
+    "within_query_auroc_macro": 0.7361111111111112
+  },
+  "fmap": {
+    "bins": "log2",
+    "chains": [
+      {
+        "acceptance": 0.6738,
+        "accepted": 37059,
+        "accepted_k2": 24381,
+        "accepted_k3": 8554,
+        "accepted_k4plus": 4124,
+        "chain": 0,
+        "conservation": {
+          "allowed_cells": true,
+          "column_margins": true,
+          "row_by_bin_margins": true,
+          "row_margins": true
+        },
+        "fraction_observed_cells_touched": 1.0,
+        "proposals": 55000,
+        "seed": 7
+      },
+      {
+        "acceptance": 0.6734545454545454,
+        "accepted": 37040,
+        "accepted_k2": 24143,
+        "accepted_k3": 8723,
+        "accepted_k4plus": 4174,
+        "chain": 1,
+        "conservation": {
+          "allowed_cells": true,
+          "column_margins": true,
+          "row_by_bin_margins": true,
+          "row_margins": true
+        },
+        "fraction_observed_cells_touched": 1.0,
+        "proposals": 55000,
+        "seed": 104736
+      },
+      {
+        "acceptance": 0.669290909090909,
+        "accepted": 36811,
+        "accepted_k2": 24046,
+        "accepted_k3": 8599,
+        "accepted_k4plus": 4166,
+        "chain": 2,
+        "conservation": {
+          "allowed_cells": true,
+          "column_margins": true,
+          "row_by_bin_margins": true,
+          "row_margins": true
+        },
+        "fraction_observed_cells_touched": 1.0,
+        "proposals": 55000,
+        "seed": 209465
+      },
+      {
+        "acceptance": 0.6705272727272727,
+        "accepted": 36879,
+        "accepted_k2": 24180,
+        "accepted_k3": 8621,
+        "accepted_k4plus": 4078,
+        "chain": 3,
+        "conservation": {
+          "allowed_cells": true,
+          "column_margins": true,
+          "row_by_bin_margins": true,
+          "row_margins": true
+        },
+        "fraction_observed_cells_touched": 1.0,
+        "proposals": 55000,
+        "seed": 314194
+      }
+    ],
+    "cycle_support": "all feasible lengths",
+    "effects": {
+      "overall": {
+        "fmap_excess": 0.14322916666666008,
+        "mean_ess_approx": 385.45243344039665,
+        "mean_mcse_approx": 0.004985462139737502,
+        "n_heldout": 8,
+        "null_mean_percentile": 0.5928819444444511,
+        "observed_mean_percentile": 0.7361111111111112,
+        "rhat": 1.0081919548670326
+      }
+    },
+    "n_eligible_cells": 152,
+    "n_heldout": 8,
+    "note": "Conditional MCMC estimate; inspect chain acceptance, Rhat, approximate mean ESS and MCSE. No estimate is reported if a chain has zero accepted moves; disconnected components or poor mixing need investigation. Strata are contributions under the same joint reference, NOT separate low/high stratum references used in the manuscript. Exact manuscript numbers also depend on original masks and sampler schedule.",
+    "reference": "fixed row/column margins, row-by-candidate-degree-bin counts, eligibility masks",
+    "settings": {
+      "burn": 15000,
+      "chains": 4,
+      "draws_per_chain": 100,
+      "max_cycle": 0,
+      "seed": 7,
+      "thin": 400,
+      "threshold": 8
+    },
+    "status": "OK"
+  },
+  "input": {
+    "background_pairs": 144,
+    "background_rule": "explicit label 0 only",
+    "eligible_pairs": 152,
+    "format": "long CSV",
+    "heldout_positives": 8,
+    "known_associations": "known_associations.csv",
+    "matrix_shape": [
+      8,
+      20
+    ],
+    "predictions": "predictions.csv",
+    "reference_edges_in_panel": 8,
+    "reference_edges_outside_panel": 0,
+    "reference_edges_total": 8,
+    "score_direction": "higher",
+    "scored_pairs": 152
+  },
+  "input_check": {
+    "background_pairs": 144,
+    "candidates": 20,
+    "capped_k_queries": {
+      "10": 0,
+      "20": 8,
+      "50": 8
+    },
+    "eligible_pairs": 152,
+    "excluded_known_scored_pairs": 0,
+    "heldout_positives": 8,
+    "max_candidates_positive_queries": 19,
+    "min_candidates_positive_queries": 19,
+    "positive_queries": 8,
+    "potential_qar_comparisons": 56,
+    "potential_qar_queries": 8,
+    "queries": 8,
+    "ranking_only_pairs": 0,
+    "reference_candidates_with_zero_degree": 12,
+    "reference_edges_outside_panel": 0,
+    "reference_edges_total": 8,
+    "reference_queries_with_zero_degree": 0,
+    "scored_pairs": 152,
+    "two_class_queries": 8
+  },
+  "metrics": [
+    {
+      "interpretation": "Global discrimination; reference = candidate degree",
+      "metric": "Pooled AUROC",
+      "reason": "",
+      "reference": 0.8333333333333334,
+      "status": "OK",
+      "value": 0.7152777777777778
+    },
+    {
+      "interpretation": "Equal query weight; reference = candidate degree",
+      "metric": "Macro query AUROC",
+      "reason": "",
+      "reference": 0.8333333333333334,
+      "status": "OK",
+      "value": 0.7361111111111112
+    },
+    {
+      "interpretation": "Macro retrieval; reference = candidate degree",
+      "metric": "Recall@10",
+      "reason": "",
+      "reference": 1.0,
+      "status": "OK",
+      "value": 0.875
+    },
+    {
+      "interpretation": "Macro retrieval; reference = candidate degree",
+      "metric": "Recall@20",
+      "reason": "",
+      "reference": 1.0,
+      "status": "OK",
+      "value": 1.0
+    },
+    {
+      "interpretation": "Macro retrieval; reference = candidate degree",
+      "metric": "Recall@50",
+      "reason": "",
+      "reference": 1.0,
+      "status": "OK",
+      "value": 1.0
+    },
+    {
+      "interpretation": "Expected reciprocal rank; reference = candidate degree",
+      "metric": "MRR",
+      "reason": "",
+      "reference": 0.3704081632653061,
+      "status": "OK",
+      "value": 0.4154265873015873
+    },
+    {
+      "interpretation": "Centered minus original pooled AUROC on fixed pairs",
+      "metric": "PDC row centering",
+      "reason": "",
+      "reference": 0,
+      "status": "OK",
+      "value": 0.0
+    },
+    {
+      "interpretation": "AUROC(candidate degree + query degree) minus AUROC(candidate degree)",
+      "metric": "PDC degree offset",
+      "reason": "",
+      "reference": 0,
+      "status": "OK",
+      "value": 0.0
+    },
+    {
+      "interpretation": "Native/matched hits on common candidates",
+      "metric": "QAR@10",
+      "reason": "",
+      "reference": 1,
+      "status": "OK",
+      "value": 1.3124999999999998
+    },
+    {
+      "interpretation": "Native/matched hits on common candidates",
+      "metric": "QAR@20",
+      "reason": "",
+      "reference": 1,
+      "status": "OK",
+      "value": 1.0
+    },
+    {
+      "interpretation": "Native/matched hits on common candidates",
+      "metric": "QAR@50",
+      "reason": "",
+      "reference": 1,
+      "status": "OK",
+      "value": 1.0
+    },
+    {
+      "interpretation": "Native/matched macro AUROC on common two-class pairs",
+      "metric": "QAR-AUC",
+      "reason": "",
+      "reference": 1,
+      "status": "OK",
+      "value": 1.2748414376321355
+    },
+    {
+      "interpretation": "Observed minus constrained reference mean percentile; inspect chain diagnostics",
+      "metric": "FMAP",
+      "reason": "",
+      "reference": 0,
+      "status": "EXPLORATORY",
+      "value": 0.14322916666666008
+    }
+  ],
+  "pdc": {
+    "background_pairs": 144,
+    "center_scope": "eligible",
+    "centered_decomposition": {
+      "between_auc": 0.7123015873015873,
+      "between_comparisons": 1008,
+      "pooled_auc": 0.7152777777777778,
+      "status": "OK",
+      "total_comparisons": 1152,
+      "within_auc": 0.7361111111111112,
+      "within_comparisons": 144,
+      "within_weight": 0.125
+    },
+    "degree_plus_query_auroc": 0.8333333333333334,
+    "degree_prior_auroc": 0.8333333333333334,
+    "degree_scale": "raw",
+    "model_pooled_auroc": 0.7152777777777778,
+    "model_row_centered_auroc": 0.7152777777777778,
+    "note": "Signed transformed-minus-original AUROC on fixed labeled pairs.",
+    "original_decomposition": {
+      "between_auc": 0.7123015873015873,
+      "between_comparisons": 1008,
+      "pooled_auc": 0.7152777777777778,
+      "status": "OK",
+      "total_comparisons": 1152,
+      "within_auc": 0.7361111111111112,
+      "within_comparisons": 144,
+      "within_weight": 0.125
+    },
+    "pdc_degree_reference": 0.0,
+    "pdc_model_row_centering": 0.0,
+    "positives": 8,
+    "row_ranks_invariant": true,
+    "sampled_pairs": 152,
+    "status": "OK"
+  },
+  "provenance": {
+    "known_associations.csv": "91e882fd035f916eccc52c56a506ca9602be2f8617745f7f9627902cd75c818a",
+    "predictions.csv": "80084bf390f3edd36935dcacb7728efacfaa0edf6f8abfd982358d08a32436c2"
+  },
+  "qar": {
+    "10": {
+      "average_retained_heldout_positives": 6.857142857142856,
+      "degree_match": "exact",
+      "donor_hits": 4.571428571428571,
+      "k": 10,
+      "native_hits": 5.999999999999999,
+      "native_minus_donor_hits": 1.428571428571428,
+      "note": "Symmetric common-candidate mask removes training positives of BOTH recipient and donor. Aggregation averages over matched donors within each recipient, then sums hits.",
+      "ordered_donor_pairs": 56,
+      "original_heldout_positives_eligible": 8,
+      "pool": "test-panel",
+      "potential_matched_pairs": 56,
+      "qar_ratio": 1.3124999999999998,
+      "recipients": 8,
+      "status": "OK"
+    },
+    "20": {
+      "average_retained_heldout_positives": 6.857142857142856,
+      "degree_match": "exact",
+      "donor_hits": 6.857142857142856,
+      "k": 20,
+      "native_hits": 6.857142857142856,
+      "native_minus_donor_hits": 0.0,
+      "note": "Symmetric common-candidate mask removes training positives of BOTH recipient and donor. Aggregation averages over matched donors within each recipient, then sums hits.",
+      "ordered_donor_pairs": 56,
+      "original_heldout_positives_eligible": 8,
+      "pool": "test-panel",
+      "potential_matched_pairs": 56,
+      "qar_ratio": 1.0,
+      "recipients": 8,
+      "status": "OK"
+    },
+    "50": {
+      "average_retained_heldout_positives": 6.857142857142856,
+      "degree_match": "exact",
+      "donor_hits": 6.857142857142856,
+      "k": 50,
+      "native_hits": 6.857142857142856,
+      "native_minus_donor_hits": 0.0,
+      "note": "Symmetric common-candidate mask removes training positives of BOTH recipient and donor. Aggregation averages over matched donors within each recipient, then sums hits.",
+      "ordered_donor_pairs": 56,
+      "original_heldout_positives_eligible": 8,
+      "pool": "test-panel",
+      "potential_matched_pairs": 56,
+      "qar_ratio": 1.0,
+      "recipients": 8,
+      "status": "OK"
+    }
+  },
+  "qar_auc": {
+    "donor_auroc_mean": 0.579656862745098,
+    "native_auroc_mean": 0.7389705882352942,
+    "note": "Both rankings use the same common eligible two-class recipient pairs; equal query weight.",
+    "ordered_donor_pairs": 48,
+    "qar_auc_difference": 0.15931372549019618,
+    "qar_auc_ratio": 1.2748414376321355,
+    "recipients": 8,
+    "status": "OK"
+  },
+  "retrieval": {
+    "eligible_queries": 8,
+    "heldout_positives": 8,
+    "metrics": {
+      "average_precision": 0.4154265873015873,
+      "hits@10": 0.875,
+      "hits@20": 1.0,
+      "hits@50": 1.0,
+      "ndcg@10": 0.5169918938498177,
+      "ndcg@20": 0.5464180080206475,
+      "ndcg@50": 0.5464180080206475,
+      "precision@10": 0.08750000000000001,
+      "precision@20": 0.05263157894736842,
+      "precision@50": 0.05263157894736842,
+      "recall@10": 0.875,
+      "recall@20": 1.0,
+      "recall@50": 1.0,
+      "reciprocal_rank": 0.4154265873015873
+    },
+    "status": "OK"
+  },
+  "settings": {
+    "center_scope": "eligible",
+    "command": "analyze",
+    "k": "10,20,50",
+    "known": "known_associations.csv",
+    "max_dense_gib": 4,
+    "output": "results",
+    "predictions": "predictions.csv",
+    "profile": "quick",
+    "score_direction": "higher",
+    "seed": 7
+  },
+  "toolkit": {
+    "name": "InfoRADAR (miR-RADAR)",
+    "version": "0.2.0rc2"
+  },
+  "warnings": [
+    "K=20: 8/8 positive queries have at most K candidates; top-K includes their entire list. Consider a smaller experimental budget if appropriate.",
+    "K=50: 8/8 positive queries have at most K candidates; top-K includes their entire list. Consider a smaller experimental budget if appropriate.",
+    "FMAP chain diagnostics are incomplete or below the screening thresholds (R-hat <= 1.01, approximate mean ESS >= 400). Do not use the estimate for publication without further assessment."
+  ]
+}

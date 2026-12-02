@@ -1,0 +1,13 @@
+unit,model,metric,computed,expected,tolerance,passed,mode
+original split,Binary,AUROC,0.9564757492226544,0.9565,5.0001e-05,True,frozen_scores
+original split,Binary,macro_AUROC,0.9232064771008305,0.9232,5.0001e-05,True,frozen_scores
+original split,Binary,QAR50,1.108789517014894,1.108789517014894,1e-10,True,frozen_scores
+original split,Binary,Recall50,0.727489368180506,0.7275,5.0001e-05,True,frozen_scores
+original split,Binary,recipients,503.0,503.0,0.0,True,frozen_scores
+original split,Binary,comparisons,22471.0,22471.0,0.0,True,frozen_scores
+original split,LambdaRank,AUROC,0.8694311216843061,0.8694,5.0001e-05,True,frozen_scores
+original split,LambdaRank,macro_AUROC,0.9225896363297231,0.9226,5.0001e-05,True,frozen_scores
+original split,LambdaRank,QAR50,1.0836240219073632,1.0836240219073632,1e-10,True,frozen_scores
+original split,LambdaRank,Recall50,0.7291550102658018,0.7292,5.0001e-05,True,frozen_scores
+original split,LambdaRank,recipients,503.0,503.0,0.0,True,frozen_scores
+original split,LambdaRank,comparisons,22471.0,22471.0,0.0,True,frozen_scores

@@ -1,0 +1,63 @@
+0.2.0rc3
+hmdd-v2: Fig. 3A/B (archived pairs only); Tables S3/S27/S28 (selected rows)
+hmdd-v32: Table 2 full-GIP rows; Tables S5/S11/S12 (selected metrics)
+hmdd-v32-fmap: Table 2 LambdaRank full-GIP FMAP; primary historical chain regeneration
+rna: Table 5 / SI S13 Table S50 (primary archived-state replay)
+dti-reference: Table 4 target-degree baseline and DTI FMAP occupancy constraints (no upstream predictions)
+dti: Table 4 / SI S12: selected metrics across 27 IDIT blocks (not IC-index)
+synthetic-check: SI S3: exact 484-state space and formal invariance checks (not the archived 120 worlds)
+synthetic-check: 9/9 numerical comparisons passed.
+Scope: SI S3: exact 484-state space and formal invariance checks (not the archived 120 worlds)
+Open comparison.csv for computed and reference values, tolerance and pass/fail.
+See the mode column for frozen-score, archived-state, or regenerated-reference comparisons.
+This is not a full paper reproduction.
+
+hmdd-v32: 12/12 numerical comparisons passed.
+Scope: Table 2 full-GIP rows; Tables S5/S11/S12 (selected metrics)
+Open comparison.csv for computed and reference values, tolerance and pass/fail.
+See the mode column for frozen-score, archived-state, or regenerated-reference comparisons.
+This is not a full paper reproduction.
+
+Created demo/predictions.csv and demo/known_associations.csv
+Input check passed. Scored pairs: 152; eligible: 152; scored known pairs excluded: 0.
+Queries: 8; with held-out links: 8; with both AUROC classes: 8.
+Held-out links: 8; AUROC background: 144; ranking-only pairs: 0.
+Reference links: 8 (0 outside the rectangular score-ID panel).
+Potential QAR comparisons before masking: 56 across 8 queries.
+Score direction: higher; PDC centering scope: eligible.
+Warning: K=20: 8/8 positive queries have at most K candidates; top-K includes their entire list. Consider a smaller experimental budget if appropriate.
+Warning: K=50: 8/8 positive queries have at most K candidates; top-K includes their entire list. Consider a smaller experimental budget if appropriate.
+No metrics calculated. Candidate completeness, score direction and reference provenance must be confirmed by the user.
+Input check passed. Scored pairs: 152; eligible: 152; scored known pairs excluded: 0.
+Queries: 8; with held-out links: 8; with both AUROC classes: 8.
+Held-out links: 8; AUROC background: 144; ranking-only pairs: 0.
+Reference links: 8 (0 outside the rectangular score-ID panel).
+Potential QAR comparisons before masking: 56 across 8 queries.
+Score direction: higher; PDC centering scope: eligible.
+Warning: K=20: 8/8 positive queries have at most K candidates; top-K includes their entire list. Consider a smaller experimental budget if appropriate.
+Warning: K=50: 8/8 positive queries have at most K candidates; top-K includes their entire list. Consider a smaller experimental budget if appropriate.
+Calculating retrieval, discrimination and PDC...
+Calculating QAR on exact-degree matched common candidates...
+# InfoRADAR evaluation
+
+Toolkit version: 0.2.0rc3; profile: deterministic.
+
+Input: 8 queries; 8 held-out associations; 144 AUROC background pairs.
+
+| Metric | Value | Reference | Status |
+|---|---:|---:|---|
+| Pooled AUROC | 0.715278 | 0.833333 | OK |
+| Macro query AUROC | 0.736111 | 0.833333 | OK |
+| Recall@10 | 0.875000 | 1.000000 | OK |
+| Recall@20 | 1.000000 | 1.000000 | OK |
+| Recall@50 | 1.000000 | 1.000000 | OK |
+| MRR | 0.415427 | 0.370408 | OK |
+| PDC row centering | 0.000000 | 0.000000 | OK |
+| PDC degree offset | 0.000000 | 0.000000 | OK |
+| QAR@10 | 1.312500 | 1.000000 | OK |
+| QAR@20 | 1.000000 | 1.000000 | OK |
+| QAR@50 | 1.000000 | 1.000000 | OK |
+| QAR-AUC | 1.274841 | 1.000000 | OK |
+| FMAP | NA | 0.000000 | NOT_RUN |
+
+Open demo_results/report.html in your browser; full details: demo_results/summary.json

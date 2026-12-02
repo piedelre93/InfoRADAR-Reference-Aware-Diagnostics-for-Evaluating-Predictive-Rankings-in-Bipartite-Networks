@@ -1,0 +1,106 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>InfoRADAR reproduction: synthetic-check</title><style>body{font:16px/1.5 system-ui,sans-serif;max-width:1180px;margin:2rem auto;padding:0 1rem;color:#222}h1{line-height:1.15}table{border-collapse:collapse;font-size:13px;width:100%}td,th{border-bottom:1px solid #ddd;padding:.5rem;text-align:left}th{background:#eee}.status{font-weight:700;color:#186642}code{overflow-wrap:anywhere}.note{color:#555}.scroll{overflow-x:auto}</style><h1>InfoRADAR paper reproduction — synthetic-check</h1><p class="status">PASS: 9/9 selected numerical comparisons</p><p>All selected checks passed.</p><p><strong>Scope:</strong> SI S3: exact 484-state space and formal invariance checks (not the archived 120 worlds)</p><p class="note">A pass applies only to the listed checks, not to the complete manuscript. Archived states/occupancies and newly generated chains are distinct. See the mode column. Toolkit 0.2.0rc3.</p><p>Input SHA-256: <code>None</code></p><p><a href="comparison.csv">Download numerical comparisons (CSV)</a> · <a href="run.json">Run metadata (JSON)</a></p><div class="scroll"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>unit</th>
+      <th>model</th>
+      <th>metric</th>
+      <th>computed</th>
+      <th>expected</th>
+      <th>tolerance</th>
+      <th>passed</th>
+      <th>mode</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td></td>
+      <td>enumeration</td>
+      <td>group A states</td>
+      <td>22</td>
+      <td>22</td>
+      <td>0</td>
+      <td>PASS</td>
+      <td>exact_enumeration</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>enumeration</td>
+      <td>group B states</td>
+      <td>22</td>
+      <td>22</td>
+      <td>0</td>
+      <td>PASS</td>
+      <td>exact_enumeration</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>enumeration</td>
+      <td>joint states</td>
+      <td>484</td>
+      <td>484</td>
+      <td>0</td>
+      <td>PASS</td>
+      <td>exact_enumeration</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>candidate-only</td>
+      <td>FMAP</td>
+      <td>4.625929269e-18</td>
+      <td>0</td>
+      <td>1e-10</td>
+      <td>PASS</td>
+      <td>formal_invariance_check</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>candidate-only</td>
+      <td>QAR@2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1e-10</td>
+      <td>PASS</td>
+      <td>formal_invariance_check</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>candidate-only plus query offset</td>
+      <td>FMAP</td>
+      <td>4.625929269e-18</td>
+      <td>0</td>
+      <td>1e-10</td>
+      <td>PASS</td>
+      <td>formal_invariance_check</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>candidate-only plus query offset</td>
+      <td>QAR@2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1e-10</td>
+      <td>PASS</td>
+      <td>formal_invariance_check</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>all ties</td>
+      <td>FMAP</td>
+      <td>2.312964635e-18</td>
+      <td>0</td>
+      <td>1e-10</td>
+      <td>PASS</td>
+      <td>formal_invariance_check</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>all ties</td>
+      <td>QAR@2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1e-10</td>
+      <td>PASS</td>
+      <td>formal_invariance_check</td>
+    </tr>
+  </tbody>
+</table></div></html>

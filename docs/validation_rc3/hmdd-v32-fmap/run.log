@@ -1,0 +1,10 @@
+Historical FMAP chain 0 max error 0.0
+Historical FMAP chain 1 max error 0.0
+Historical FMAP chain 2 max error 0.0
+Historical FMAP chain 3 max error 0.0
+hmdd-v32-fmap: 11/11 numerical comparisons passed.
+Scope: Table 2 LambdaRank full-GIP FMAP; primary historical chain regeneration
+Open comparison.csv for computed and reference values, tolerance and pass/fail.
+See the mode column for frozen-score, archived-state, or regenerated-reference comparisons.
+This is not a full paper reproduction.
+

@@ -1,0 +1,25 @@
+Input: 8 queries, 20 distinct candidates, 152 eligible pairs
+Calculating retrieval, discrimination and PDC...
+Calculating QAR on exact-degree matched common candidates...
+Calculating FMAP (quick; four chains)...
+# InfoRADAR evaluation
+
+Input: 8 queries; 8 held-out associations; 144 AUROC background pairs.
+
+| Metric | Value | Reference | Status |
+|---|---:|---:|---|
+| Pooled AUROC | 0.715278 | 0.833333 | OK |
+| Macro query AUROC | 0.736111 | 0.833333 | OK |
+| Recall@10 | 0.875000 | 1.000000 | OK |
+| Recall@20 | 1.000000 | 1.000000 | OK |
+| Recall@50 | 1.000000 | 1.000000 | OK |
+| MRR | 0.415427 | 0.370408 | OK |
+| PDC row centering | 0.000000 | 0.000000 | OK |
+| PDC degree offset | 0.000000 | 0.000000 | OK |
+| QAR@10 | 1.312500 | 1.000000 | OK |
+| QAR@20 | 1.000000 | 1.000000 | OK |
+| QAR@50 | 1.000000 | 1.000000 | OK |
+| QAR-AUC | 1.274841 | 1.000000 | OK |
+| FMAP | 0.143229 | 0.000000 | EXPLORATORY |
+
+Read wheel_results/report.md; full details: wheel_results/summary.json

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/mnt/data/radar_cycle2/venv/bin/info-radar", line 5, in <module>
+    from mir_radar.cli import main
+  File "/mnt/data/radar_cycle2/venv/lib/python3.13/site-packages/mir_radar/cli.py", line 11, in <module>
+    from .io import load_dataset, load_predictions
+  File "/mnt/data/radar_cycle2/venv/lib/python3.13/site-packages/mir_radar/io.py", line 5, in <module>
+    import pandas as pd
+ModuleNotFoundError: No module named 'pandas'

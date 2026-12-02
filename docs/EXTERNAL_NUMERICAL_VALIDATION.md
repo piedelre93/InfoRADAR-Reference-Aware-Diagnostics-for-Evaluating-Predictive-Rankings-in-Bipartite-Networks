@@ -1,3 +1,5 @@
+> Historical v0.1.2 validation retained for provenance. For the corrected manuscript and the known raw-vs-log PDC discrepancy see [RC3 validation](VALIDATION_RC3.md).
+
 # Numerical validation against original-method audit sources
 
 Status: 2026-11-04. Independent-source parity, **not upstream executable parity**.

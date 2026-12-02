@@ -1,0 +1,5 @@
+chain,seed,retained,max_absolute_error,exact_float_values,accepted,row_margins,column_margins,allowed_cells,row_by_bin_margins
+0,20264291,1100,0.0,True,804752,True,True,True,True
+1,20301910,1100,0.0,True,806169,True,True,True,True
+2,20339529,1100,0.0,True,804543,True,True,True,True
+3,20377148,1100,0.0,True,805418,True,True,True,True

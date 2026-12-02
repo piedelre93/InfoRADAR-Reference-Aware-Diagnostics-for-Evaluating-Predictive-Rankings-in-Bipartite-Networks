@@ -1,0 +1,10 @@
+unit,model,metric,computed,expected,tolerance,passed,mode
+,enumeration,group A states,22.0,22.0,0.0,True,exact_enumeration
+,enumeration,group B states,22.0,22.0,0.0,True,exact_enumeration
+,enumeration,joint states,484.0,484.0,0.0,True,exact_enumeration
+,candidate-only,FMAP,4.625929269271485e-18,0.0,1e-10,True,formal_invariance_check
+,candidate-only,QAR@2,1.0,1.0,1e-10,True,formal_invariance_check
+,candidate-only plus query offset,FMAP,4.625929269271485e-18,0.0,1e-10,True,formal_invariance_check
+,candidate-only plus query offset,QAR@2,1.0,1.0,1e-10,True,formal_invariance_check
+,all ties,FMAP,2.3129646346357427e-18,0.0,1e-10,True,formal_invariance_check
+,all ties,QAR@2,1.0,1.0,1e-10,True,formal_invariance_check
